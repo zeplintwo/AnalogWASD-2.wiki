@@ -4,4 +4,6 @@
 
 [What is supported?](https://github.com/zeplintwo/AnalogWASD-2/wiki/What-is-supported%3F)
 
+[Basic Script Install](https://github.com/zeplintwo/AnalogWASD-2/wiki/Basic-Script-Install)
+
 [Resources](https://github.com/zeplintwo/AnalogWASD-2/wiki/Resources)

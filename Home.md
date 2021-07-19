@@ -3,3 +3,5 @@
 [How does this work and why should I care?](https://github.com/zeplintwo/AnalogWASD-2/wiki/How-it-works-and-why-should-I-care%3F)
 
 [What is supported?](https://github.com/zeplintwo/AnalogWASD-2/wiki/What-is-supported%3F)
+
+[Resources](https://github.com/zeplintwo/AnalogWASD-2/wiki/Resources)

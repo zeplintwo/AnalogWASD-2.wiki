@@ -1,1 +1,1 @@
-![Default Keybinds](https://imgur.com/a/5xNlsSy)
+![](https://imgur.com/a/5xNlsSy)

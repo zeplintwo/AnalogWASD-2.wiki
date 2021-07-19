@@ -1,4 +1,4 @@
-# Welcome to the AnalogWASD-2 wiki!
+# Welcome to the Analog WASD wiki!
 
 [How does this work and why should I care?](https://github.com/zeplintwo/AnalogWASD-2/wiki/How-it-works-and-why-should-I-care%3F)
 

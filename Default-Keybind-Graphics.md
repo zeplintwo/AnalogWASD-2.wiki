@@ -1,1 +1,1 @@
-![Default Keybinds](https://github.com/zeplintwo/AnalogWASD-2/blob/master/Beginners-Map.gif)
+![Default Keybinds](https://imgur.com/BhidBjC)

@@ -6,4 +6,6 @@
 
 [Basic Script Install](https://github.com/zeplintwo/AnalogWASD-2/wiki/Basic-Script-Install)
 
+[Basic Keybind Graphics](https://github.com/zeplintwo/AnalogWASD-2/wiki/Default-Keybind-Graphics)
+
 [Resources](https://github.com/zeplintwo/AnalogWASD-2/wiki/Resources)
